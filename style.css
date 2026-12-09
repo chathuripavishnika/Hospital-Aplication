@@ -1,3 +1,9 @@
+body{
+     background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYEca0fvtG8NZFEiSUGZcLmROGLjtA6ByCt33U047-lg&s=10");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
 h1{
     font-size: 45px;
     color: firebrick;
@@ -6,12 +12,12 @@ h1{
 
 h3{
     font-size: 35px;
-    color:dodgerblue;
+    color:darkblue;
 }
 
 h4{
     font-size: 30px;
-    color: midnightblue;
+    color: black;
 }
 
 input {
@@ -23,16 +29,11 @@ input {
     border: 5px;
     text-align: center;
     font-size: 30px;
-    color: blue;
+   background-color: powderblue;
 }
 label{
     font-size: 30px;
     color: black;
 }
 
-.text {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 15px;
-}
+
