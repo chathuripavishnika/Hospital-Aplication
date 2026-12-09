@@ -3,19 +3,23 @@ h1{
     color: firebrick;
 }
 
-.text{
+
+h3{
+    font-size: 35px;
+    color:dodgerblue;
+}
+
+h4{
+    font-size: 30px;
+    color: midnightblue;
+}
+
+input {
+    display: block;
+    margin-bottom: 10px;
+    padding: 10px;
     width: 100%;
     height: 50px;
     border: 5px;
     text-align: center;
-}
-
-h3{
-    font-size: 30px;
-    color: darkblue;
-}
-
-h4{
-    font-size: 20px;
-    color: midnightblue;
 }
