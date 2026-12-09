@@ -9,3 +9,13 @@ h1{
     border: 5px;
     text-align: center;
 }
+
+h3{
+    font-size: 30px;
+    color: darkblue;
+}
+
+h4{
+    font-size: 20px;
+    color: midnightblue;
+}
