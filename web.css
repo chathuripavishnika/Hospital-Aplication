@@ -1,11 +1,12 @@
 body{
-    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqRaDoBtm9cW1IlwxWVdOy8pf0_mcZ05_L7Bpp3bD3sQ&s=10");
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY-cYgRD8F6r95ZpvkmE29imvf91MplZI8bv8GreZoXg&s=10");
     background-repeat: no-repeat;
     background-size:cover ;
     background-position: center;
 
 
 }
+
 .title{
     font-size: 100px;
     color: darkred;
