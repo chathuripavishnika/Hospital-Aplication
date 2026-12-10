@@ -1,5 +1,5 @@
 body{
-    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY-cYgRD8F6r95ZpvkmE29imvf91MplZI8bv8GreZoXg&s=10");
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbQDFVtejBVwReNn8k9O5NC7If3LKCwT3j-0WvxMAHiQ&s=10");
     background-repeat: no-repeat;
     background-size:cover ;
     background-position: center;
@@ -9,7 +9,7 @@ body{
 
 .title{
     font-size: 100px;
-    color: darkred;
+    color:bisque;
     
 
 }
