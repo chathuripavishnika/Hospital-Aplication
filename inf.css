@@ -4,3 +4,9 @@ body{
     background-repeat: no-repeat;
     background-position: center;
 }
+
+h1{
+    color: midnightblue;
+    font-size: 60px;
+
+}
